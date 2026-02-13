@@ -1,0 +1,8 @@
+lumibot
+alpaca-trade-api
+yfinance
+pandas
+numpy
+matplotlib
+requests
+
